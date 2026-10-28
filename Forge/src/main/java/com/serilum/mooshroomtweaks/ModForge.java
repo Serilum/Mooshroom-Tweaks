@@ -1,13 +1,11 @@
-package com.natamus.mooshroomtweaks;
+package com.serilum.mooshroomtweaks;
 
 import com.natamus.collective.check.RegisterMod;
 import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.mooshroomtweaks.forge.config.IntegrateForgeConfig;
-import com.natamus.mooshroomtweaks.forge.events.ForgeMooshroomEvent;
-import com.natamus.mooshroomtweaks.util.Reference;
-import net.minecraftforge.common.MinecraftForge;
+import com.serilum.mooshroomtweaks.forge.config.IntegrateForgeConfig;
+import com.serilum.mooshroomtweaks.forge.events.ForgeMooshroomEvent;
+import com.serilum.mooshroomtweaks.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
-import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLLoadCompleteEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -32,7 +30,7 @@ public class ModForge {
 	}
 
 	private void loadComplete(final FMLLoadCompleteEvent event) {
-    	ForgeMooshroomEvent.registerEventsInBus();
+		ForgeMooshroomEvent.registerEventsInBus();
 	}
 
 	private static void setGlobalConstants() {
