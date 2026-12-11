@@ -1,6 +1,6 @@
 package com.serilum.mooshroomtweaks.events;
 
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.mooshroomtweaks.config.ConfigHandler;
 import com.serilum.mooshroomtweaks.util.Reference;
 import net.minecraft.world.entity.Entity;

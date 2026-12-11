@@ -1,6 +1,6 @@
 package com.serilum.mooshroomtweaks.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.mooshroomtweaks.util.Reference;
 
 import java.util.Arrays;

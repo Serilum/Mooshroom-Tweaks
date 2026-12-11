@@ -1,7 +1,7 @@
 package com.serilum.mooshroomtweaks;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.mooshroomtweaks.events.MooshroomEvent;
 import com.serilum.mooshroomtweaks.util.Reference;
 import net.fabricmc.api.ModInitializer;

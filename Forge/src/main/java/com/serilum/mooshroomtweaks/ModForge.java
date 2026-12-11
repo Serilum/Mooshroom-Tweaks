@@ -1,7 +1,7 @@
 package com.serilum.mooshroomtweaks;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.mooshroomtweaks.forge.config.IntegrateForgeConfig;
 import com.serilum.mooshroomtweaks.forge.events.ForgeMooshroomEvent;
 import com.serilum.mooshroomtweaks.util.Reference;
